@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "LostLens",
+    "slug": "lostlens",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "lostlens",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow LostLens to access your photos to attach lost or found item images.",
+          "cameraPermission": "Allow LostLens to use the camera to photograph lost or found items."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow LostLens to tag where an item was lost or found on campus."
+        }
+      ]
+    ]
+  }
+}

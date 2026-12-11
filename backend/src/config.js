@@ -1,0 +1,38 @@
+module.exports = {
+  PORT: process.env.PORT || 4000,
+  JWT_SECRET: process.env.JWT_SECRET || 'lostlens-campus-dev-secret-change-in-prod',
+  ALLOWED_EMAIL_DOMAINS: ['college.edu', 'university.edu', 'campus.edu', 'edu.in', 'ac.in'],
+  MATCH_WEIGHTS: {
+    image: 0.35,
+    text: 0.35,
+    location: 0.15,
+    time: 0.15,
+  },
+  MATCH_THRESHOLD: 0.45,
+  CATEGORIES: [
+    'Wallet & Cards',
+    'Electronics',
+    'Keys & ID',
+    'Bags & Accessories',
+    'Books & Stationery',
+    'Bottles & Gear',
+    'Clothing',
+    'Other',
+  ],
+  CAMPUS_LOCATIONS: [
+    { id: 'canteen', name: 'College Canteen', lat: 28.6139, lng: 77.2090, zone: 'Central' },
+    { id: 'library', name: 'Central Library', lat: 28.6145, lng: 77.2098, zone: 'Academic' },
+    { id: 'auditorium', name: 'Main Auditorium', lat: 28.6132, lng: 77.2102, zone: 'Cultural' },
+    { id: 'cs-block', name: 'CS & Engineering Block', lat: 28.6150, lng: 77.2084, zone: 'Academic' },
+    { id: 'sports', name: 'Sports Complex', lat: 28.6125, lng: 77.2078, zone: 'Recreation' },
+    { id: 'hostel-a', name: 'Hostel Block A', lat: 28.6158, lng: 77.2110, zone: 'Residential' },
+    { id: 'admin', name: 'Admin & Security Gate', lat: 28.6130, lng: 77.2088, zone: 'Entrance' },
+    { id: 'parking', name: 'Student Parking Lot', lat: 28.6122, lng: 77.2095, zone: 'Entrance' },
+  ],
+  BADGES: [
+    { id: 'first_return', name: 'First Return', description: 'Successfully returned your first found item', minPoints: 50 },
+    { id: 'good_samaritan', name: 'Good Samaritan', description: 'Returned 3+ items to fellow campus members', minPoints: 150 },
+    { id: 'campus_hero', name: 'Campus Hero', description: 'Earned 300+ Good Samaritan points', minPoints: 300 },
+    { id: 'sharp_eye', name: 'Sharp Eye', description: 'Submitted detailed found reports with high match accuracy', minPoints: 100 },
+  ],
+};
